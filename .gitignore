@@ -1,0 +1,14 @@
+# Arduino/PlatformIO build artifacts
+.pio/
+.vscode/
+build/
+*.bin
+*.elf
+*.hex
+
+# Secret files
+secrets.h
+
+# OS files
+.DS_Store
+Thumbs.db
